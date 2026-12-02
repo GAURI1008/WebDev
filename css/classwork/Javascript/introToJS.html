@@ -3,20 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Java Introduction Page</title>
+
     <style>
-        button{
-            background-color:rgb(34, 0, 255);
+        button {
+            background-color: blue;
             color: white;
             padding: 10px 20px;
         }
     </style>
 </head>
+
 <body>
-    <button onclick="alert('button clicked!')">click me</button>
+
+    <h1 id="head">Hello world!</h1>
+
+    <button onclick="document.getElementById('head').innerHTML='Welcome to JS !'">
+        Click Me
+    </button>
+
     <script>
-        alert("Button clicked!");
-        console.log("Button clicked! by Gauri");
+        console.log("Hello World!");
     </script>
+
 </body>
 </html>
