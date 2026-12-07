@@ -19,10 +19,14 @@ function showShape(type) {
     if (type === "triangle") {
         shape.style.clipPath = "polygon(50% 0, 0 100%, 100% 100%)";
     }
+    document.getElementById("message").innerText =
+    "You selected a " + type + "!";
 }
 
 function changeColor(color) {
     document.getElementById("shape").style.background = color;
+    document.getElementById("message").innerText =
+    "Looking good! Colour changed.";
 }
 
 function resizeShape(value) {
@@ -49,4 +53,20 @@ function resetShape() {
     shape.style.background = "tomato";
     shape.style.transform = "rotate(0deg)";
     showShape("square");
+}
+let colors = ["tomato", "royalblue", "seagreen", "orange", "purple", "pink"];
+
+function randomColor() {
+    let color = colors[Math.floor(Math.random() * colors.length)];
+    changeColor(color);
+    document.getElementById("message").innerText =
+        "Surprise! Your shape is now " + color + "!";
+}
+
+function moveShape() {
+    let shape = document.getElementById("shape");
+
+    shape.classList.remove("bounce");
+    void shape.offsetWidth;
+    shape.classList.add("bounce");
 }
