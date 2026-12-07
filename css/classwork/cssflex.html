@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Proportional Boxes</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .container{
+      display:flex;
+      align-items:center;
+      width: 600px;
+    height: 180px;
+    padding: 15px; 
+     gap: 15px;
+         background-color: #ecf0f1; 
+         border: 2px solid #333;
+    }
+    .box{
+      display:flex;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+      
+      font-weight: bold;
+       color: #fff; 
+       font-size: 24px;
+        border-radius: 4px;
+    }
+    .box-side{
+      flex:1;
+      background-color: #8e44ad;
+    }
+    .box-center{
+      flex:2;
+      background-color: #27ae60;
+    }
+
+   </style>
+  <body>
+  <div class="container">
+
+  <div class="box box-side">1</div>
+   <div class="box box-center">2</div>
+    <div class="box box-side">3</div>
+</div>
+  </body>
+  </html>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Java Introduction Page</title>
+    <title>Document</title>
 
     <style>
         button {
@@ -12,19 +12,26 @@
             color: white;
             padding: 10px 20px;
         }
+        .box{
+            width:400px;
+            height:400px;
+            background-color: grey;
+            margin: 25px;
+        }
     </style>
 </head>
 
 <body>
 
-    <h1 id="head">Hello world!</h1>
-
-    <button onclick="document.getElementById('head').innerHTML='Welcome to JS !'">
-        Click Me
-    </button>
-
+   <button onclick="changeColor('red')">TURN RED</button>
+   
+<button onclick="changeColor('blue')">TURN BLUE</button>
+ <div class="box" id="mybox">
+ </div>
     <script>
-        console.log("Hello World!");
+        function changeColor(color) {
+            document.getElementById("mybox").style.backgroundColor = color;
+        }
     </script>
 
 </body>
